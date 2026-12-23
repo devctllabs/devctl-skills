@@ -24,6 +24,7 @@ remain explicit gaps, never simulated passes.
 | Skill | Cases | Distinct behavior protected |
 | --- | ---: | --- |
 | [pragmatic-work](pragmatic-work/scenarios.md) | 1 | Complete, focused non-code work |
+| [feynman](feynman/scenarios.md) | 4 | Definitions grounded in examples, mathematical notation, broad topics, follow-ups and requested teach-back |
 | [simplify-code](simplify-code/scenarios.md) | 1 | Public characterization before private refactoring |
 | [outside-in-tdd](outside-in-tdd/scenarios.md) | 2 | Growing behavior versus migrating a public contract |
 | [devctl-go](devctl-go/scenarios.md) | 20 | New-application scaffold and target clarification, architecture scale, Go API documentation and named interface inputs, error ownership/growth and existing-contract preservation, SQL-builder selection/preservation, CLI configuration ownership, integration fixtures/conventions, strict HTTP wiring/migration scope, gRPC health/observers, and runtime filesystem, embedded migration, HTTP auth/health, and Kafka boundaries |

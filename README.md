@@ -13,6 +13,12 @@ An explicit-only modifier that applies DRY, YAGNI, KISS, and SOLID pragmatically
 It favors the simplest complete result, avoids repetition and speculative scope, and keeps
 responsibilities and dependencies clear.
 
+### feynman
+
+An explicit-only skill that builds from a familiar example to the accepted definition.
+It explains how the idea works, connects the definition's terms and symbols to the
+example, then applies it to a new case. Direct follow-ups continue the explanation.
+
 ### outside-in-tdd
 
 A language-neutral outside-in TDD process for handwritten production behavior.
@@ -282,6 +288,7 @@ Invoke a skill explicitly when needed:
 
 ```text
 Use $pragmatic-work to keep this task simple, focused, and well-structured.
+Use $feynman to explain idempotency using the checkout flow we just discussed.
 Use $grill-with-product-docs to shape a new project or feature and capture its durable decisions.
 Use $sync-docs to establish an existing project's documentation baseline or reconcile an implemented change.
 Use $to-system-design to publish an agreed feature design for review before running $to-spec.

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Feynman"
+  short_description: "Connect a familiar example to a precise definition"
+  default_prompt: "Use $feynman to explain this topic through a familiar example, then show how the accepted definition applies to it."
+
+policy:
+  allow_implicit_invocation: false
